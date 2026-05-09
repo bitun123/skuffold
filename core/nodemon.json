@@ -1,0 +1,8 @@
+{
+    "watch": ["src"],
+    "ext": "js",
+    "ignore": ["node_modules", "dist"],
+    "exec": "node server.js",
+    "delay": "500",
+    "lagecyWatch": true
+}
